@@ -7,3 +7,4 @@ Three core systems of the RTS are the electronics testing, the cryogenics, and o
 This wiki documents the codebase for the core parts of the system, as well as their integration.
 
 * [Robot Program](https://github.com/DUNE/FD_CE/wiki/Robot-Program)
+* [Robot System](https://github.com/DUNE/FD_CE/wiki/Robot-System)
