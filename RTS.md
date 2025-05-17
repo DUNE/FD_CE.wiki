@@ -8,4 +8,5 @@ This wiki documents the codebase for the core parts of the system, as well as th
 
 * [Robot Program](https://github.com/DUNE/FD_CE/wiki/Robot-Program)
 * [Robot System](https://github.com/DUNE/FD_CE/wiki/Robot-System)
-* [Robot Equipment](https://github.com/DUNE/FD_CE/wiki/RTS-Equipment)
+* [Equipment](https://github.com/DUNE/FD_CE/wiki/RTS-Equipment)
+* [Software Installation](https://github.com/DUNE/FD_CE/wiki/Software-Installation)
