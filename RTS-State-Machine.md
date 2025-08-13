@@ -1,5 +1,3 @@
-# DUNE-RTS-SCADA
-
 ## Overview
 This project implements a state machine for chip handling and testing automation, with support for both simulation and real hardware integration.
 
